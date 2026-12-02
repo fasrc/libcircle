@@ -94,7 +94,7 @@ void CIRCLE_tree_free(CIRCLE_tree_state_st* t)
 /* initiate and progress a reduce operation at specified interval,
  * ensures progress of reduction in background, stops reduction if
  * cleanup == 1 */
-void CIRCLE_reduce_check(CIRCLE_state_st* st, int count, int cleanup)
+void CIRCLE_reduce_check(CIRCLE_state_st* st, int64_t count, int cleanup)
 {
     int i;
     int flag;
@@ -294,7 +294,7 @@ void CIRCLE_reduce_check(CIRCLE_state_st* st, int count, int cleanup)
 }
 
 /* executes synchronous reduction with user reduce callbacks */
-void CIRCLE_reduce_sync(CIRCLE_state_st* st, int count)
+void CIRCLE_reduce_sync(CIRCLE_state_st* st, int64_t count)
 {
     int i;
     MPI_Status status;
